@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+   <body>
+      <script>
+        /*
+        const xeDap = {
+            yenXe: 456, 
+            banhXe: '450k', 
+            name3: 'hello hello'
+        }
+
+        console.log(xeDap)
+
+        console.log(xeDap.name3)
+
+        console.log(xeDap.yenXe)
+
+        xeDap.yenXe = 'abc'
+
+        console.log(xeDap)
+
+        delete xeDap.banhXe
+        xeDap.newName = true
+        console.log(xeDap)
+        */
+       const product = {
+        email: 'shirt@gmail.com', 
+        'sdt': 9999888777,
+        'abc': 7,
+        rating: {
+            stars : 4.5,
+            name99: 99,
+            Phuc: {
+                a: 1,
+                b: 2
+            }
+        },
+        func1: function soNguyen(){
+            console.log('day la function nam trong object')
+        }
+
+       }
+
+       console.log(product.name1)
+       console.log(product['so-nguyen'])
+
+       console.log(product.rating.Phuc.b)
+
+       product.func1()
+
+       console.log(typeof console.log)
+
+       /*Doi object cua js sang JSON*/
+       console.log(JSON.stringify(product))
+
+       /*Doi JSON nguoc lai object js*/
+       const a = JSON.stringify(product)
+       console.log(JSON.parse(a)) 
+    
+      </script>
+   </body>
+</html>

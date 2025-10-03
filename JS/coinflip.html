@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Coin flip</title>
+    </head>
+    <body>
+
+        <button onclick="compareToComputerMove('Head')">Choose Head</button>
+        <button onclick="compareToComputerMove('Tail')">Choose Tail</button>   
+
+        <script>           
+            function toRandomComputerMove(){
+                let computerMove = '';
+                const randomNumber = Math.random();
+                if (randomNumber >= 0 && randomNumber < 1 / 2) {
+                    computerMove = 'Head';
+                } else if (randomNumber >= 1/2 && randomNumber <=1) {
+                    computerMove = 'Tail';
+                }
+                return computerMove
+            }
+            function compareToComputerMove(playerMove){
+                const computerMove = toRandomComputerMove()
+                let result = '';
+                if (playerMove === 'Head'){
+                    if (computerMove === 'Head') {
+                        result = 'You win!';
+                    } else if (computerMove === 'Tail') {
+                        result = 'You lose!';
+                    }
+                } else if (playerMove === 'Tail'){
+                    if (computerMove === 'Tail') {
+                        result = 'You win!';
+                    } else if (computerMove === 'Head') {
+                        result = 'You lose!';
+                    }
+                }
+                alert(`You choose ${playerMove}. Computer random ${computerMove}. ${result}`);
+            }
+
+            
+
+
+        </script>
+        
+    </body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <p>Todo List Practice 1</p>
+    <input type="text" placeholder="Todo name" class="js-input1">
+    <button onclick="
+        addTodo1()
+    ">Add</button>
+
+
+    <script>
+        let todo1 = []
+        function addTodo1(){
+            const inputElem1 = document.querySelector('.js-input1')
+            console.log(inputElem1.value)
+            todo1.push(inputElem1.value)
+
+            console.log(todo1)
+        }
+        
+        
+
+    </script>
+
+</body>
+
+</html>

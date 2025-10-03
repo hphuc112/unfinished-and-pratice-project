@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+   <body>
+      <script>
+        const num1 = parseFloat(prompt("Nhap vao so nguyen: "));
+
+        if (num1 >= 0 && num1 % 2 == 0  ){
+         console.log(`Nhap vao so nguyen: ${num1}`);
+         console.log(`So ${num1} la so nguyen duong va la so chan`);
+        } else if (num1 >= 0 && num1 % 2 != 0 ){
+         console.log(`Nhap vao so nguyen: ${num1}`);
+         console.log(`So ${num1} la so nguyen duong va la so le`);
+        }  else if (num1 < 0){
+         console.log(`Nhap vao so nguyen: ${num1}`);
+         console.log(`So ${num1} la so nguyen am`);
+        } else{
+         console.log(`Input khong phai la so nguyen`);
+        }
+ 
+
+
+      </script>
+   </body>
+</html>

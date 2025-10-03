@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+  <head></head>
+  <body>
+    <script>
+      /*
+      function greet(name) {
+        if (!name) {
+          console.log('Hi there!');
+        } else {
+          console.log(`Hello ${name}!`);
+        }
+      }
+      greet('Simon');
+      greet('Alice');
+      greet();
+    
+      function fromVND(vnd){
+        return vnd/24000
+      }
+
+      function fromUSD(usd){
+        return usd*24000
+      }
+
+      function transfer(number, curency){
+        if (curency === 'vnd'){
+            const temp = fromVND(number)
+            return `${temp} usd`
+        }
+        else {
+            const temp = fromUSD(number)
+            return `${temp} vnd`
+        }
+        }
+    console.log(transfer(24000, 'vnd'))
+    console.log(transfer(3, 'usd'))
+      */
+
+        function fromVND(vnd){
+          return vnd/24000 + ' usd'
+          
+        }
+        
+        function fromUSD(usd){
+          return usd*24000 + ' vnd'
+        }
+
+        function doiTien(money, moneyNumber){
+          if (money === 'vnd'){
+            const bienThu3 = fromVND(moneyNumber)
+            return `${bienThu3}` 
+          } else if (money === 'usd'){
+            const bienThu3 = fromUSD(moneyNumber)
+            return `${bienThu3}` 
+          } else{
+            return ``
+          }
+        }
+        console.log(doiTien('dong', 24000))
+        
+        
+        /*special object
+        console.log('Quy'.length)
+        console.log('hello lalala'.toUpperCase())
+        console.log(3.0.length)
+        */
+
+
+
+
+        
+        
+
+
+    </script>
+  </body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="student-manager.css">
+</head>
+<body>
+    <h1 style="text-align: center;">Student Manager</h1>
+    <div class="container">
+        <div class="input">
+            <p>ID:</p>
+            <input type="text" class="js-id-input">
+
+            <p>Name:</p>
+            <input type="text" class="js-name-input">
+
+            <p>Birthday:</p>
+            <input type="date" class="js-date-input">
+
+            <p>Phone Number:</p>
+            <input type="text" class="js-phonenumber-input">
+        </div>
+        <button onclick="
+            addTodo()
+        "
+        class="submit-button">Submit</button>
+    </div>
+    <div 
+        class="js-todo-list todo-grid" 
+        style="
+            position: relative; 
+            left: 20%;
+            background-color: rgb(213, 213, 213);
+            padding: 10px 10px;
+            width: 550px;
+            ">
+    </div>
+
+</body>
+<script src="student-manager.js"></script>
+</html>

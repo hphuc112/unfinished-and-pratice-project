@@ -1,0 +1,51 @@
+p{
+    font-family: Arial;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.avatar{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+.little-avatar{
+    width: 30px;
+    height: 30px;
+    border-radius: 50px;
+    object-fit: cover;
+    vertical-align: middle;
+}
+.black{
+    box-shadow: 1px 1px 15px rgb(178, 176, 176);
+    display: inline-block;
+    width: 200px;
+    margin-right: 20px;
+}
+.name{
+    font-weight: bold;
+    font-size: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.mutuals-friends{
+    display: inline-block;
+    margin-left: 5px;
+    
+}
+.information{
+    margin: 0 0 10px 10px;
+}
+.second{
+    margin-bottom: 10px;
+}
+.add-friends{
+    border-radius: 15px;
+    padding: 0 10px 0 10px;
+    font-size: 17px;
+    border: none;
+    color: white;
+    width: 130px;
+    height: 50px;
+    background-color: rgb(41, 138, 216);
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>May Tinh</title>
+  </head>
+  <body>
+    <div style="background-color: bisque;
+    display: flex;
+    padding: 10px 10px;
+    flex-direction: column;
+    width: 200px;
+    position: absolute;
+    top: 50px;
+    left: 30%;
+    ">
+        <p>
+            <button onclick="nhanNut('1')">1</button>
+            <button onclick="nhanNut('2')">2</button>
+            <button onclick="nhanNut('3')">3</button>
+            <button onclick="nhanNut('+')">+</button>
+            <button onclick="nhanNut('-')">-</button>
+        </p>
+        <p>
+            <button onclick="nhanNut('4')">4</button>
+            <button onclick="nhanNut('5')">5</button>
+            <button onclick="nhanNut('6')">6</button>
+            <button onclick="nhanNut('*')">*</button>
+            <button onclick="nhanNut('/')">/</button>
+        </p>
+        <p>
+            <button onclick="nhanNut('7')">7</button>
+            <button onclick="nhanNut('8')">8</button>
+            <button onclick="nhanNut('9')">9</button>
+            <button onclick="
+                nhapSo = eval(nhapSo)
+                console.log(`= ${nhapSo}\n`)
+            ">=</button>
+            <button onclick="nhapSo=''">Clear</button>
+        </p>
+    </div>
+    
+    <script>
+        let nhapSo = ''
+        function nhanNut(giaTri){
+            nhapSo += giaTri
+            console.log(nhapSo)
+        }
+    </script>
+
+  </body>  
+</html>

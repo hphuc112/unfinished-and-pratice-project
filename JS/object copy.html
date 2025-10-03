@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+   <body>
+      <script>
+        const xinchao = {
+            /*key: value*/
+            banPhim: 150,
+            manHinh: 200,
+            noiMua: 'SG',
+            danhGia: {
+                sao: 4,
+                luotDanhGia: 90 
+            },
+            loa: function asd(){
+                console.log('Day la function trong object')
+            }
+        }
+        xinchao.banPhim = 300
+
+        console.log(xinchao)
+
+        console.log(xinchao.noiMua)
+
+        console.log(xinchao.danhGia.dislike)
+
+        xinchao.loa()
+
+        console.log(JSON.stringify(xinchao))
+        
+        const bien = JSON.stringify(xinchao)
+        console.log(JSON.parse(bien))
+        
+
+
+
+      </script>
+   </body>
+</html>

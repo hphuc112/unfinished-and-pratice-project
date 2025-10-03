@@ -1,0 +1,152 @@
+.header{
+    display: flex;
+    justify-content: space-between;
+    background-color: #f7fbff;
+
+    position: fixed;
+    right: 0px;
+    left: 0px;
+    top: 0px;
+    border-radius: 3px solid rgb(255, 255, 255);
+    box-shadow: 0px 0px 5px rgba(0,0,0,0.3);
+    z-index: 50;
+    padding-right: 20px;
+}
+
+
+
+.left-side-header{
+    display: flex;
+    align-items: center;
+    position: relative;
+    padding: 10px 10px;
+}
+.logo{
+    width: 32px;
+    margin-right: 10px;
+    border-radius: 17px;
+    box-shadow: 0px 0px 5px rgb(163, 162, 162);
+}
+.logo:hover{
+    cursor: pointer;
+}
+.search-icon-header{
+    width: 20px;
+    position: absolute;
+    left: 65px;
+    z-index: 1;
+}
+.search-bar-header{
+    width: 250px;
+    border-radius: 50px;
+    height: 30px;
+    padding-left: 40px;
+    border: none;
+    background-color: rgb(233, 233, 233);
+    margin-right: 15px;
+}
+
+
+
+.middle-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 400px;  
+}
+.middle-logo, .middle-logo1{
+    width: 25px;
+    margin-right: 10px;
+    padding: 5px 25px;
+}
+.middle-logo2{
+    width: 22px;
+    margin-right: 10px;
+    padding: 0px 15px;
+}
+.middle-logo:hover, .middle-logo2:hover{
+    background-color: rgb(227, 227, 227);
+    border-radius: 10px;
+    cursor: pointer;
+}
+.middle-logo1{
+    border-bottom: 3px solid rgb(73, 73, 213);
+}
+.middle-logo1:hover{
+    background-color: rgb(227, 227, 227);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    cursor: pointer;
+}
+.all-middle-logo{
+    position: relative;
+}
+.middle-logo-hover{
+    position: absolute;
+    bottom: -35px;
+    left: 12px;
+    padding: 5px 5px;
+    border: none;
+    color: rgb(226, 226, 226);
+    background-color: rgb(119, 119, 119);
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 500;
+    opacity: 0;
+    transition: opacity 0.25s;
+    pointer-events: none; 
+    white-space: nowrap;
+}
+.all-middle-logo:hover .middle-logo-hover {
+    opacity: 1;
+}
+
+
+
+
+.right-side-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex: 1;
+    max-width: 150px;
+}
+.right-logo{
+    width: 22px;
+    padding: 5px 5px;
+    margin-right: 11px;
+    background-color: rgb(227, 227, 227);;
+    border-radius: 15px;
+}
+.right-logo:hover{
+    cursor: pointer;
+    background-color: rgb(214, 214, 214);
+}
+.header-avatar{
+    cursor: pointer;
+    border-radius: 15px;
+    height: 30px;
+    margin-top: -4px; 
+}
+.all-rightside-logo{
+    position: relative;
+}
+.rightside-logo-hover{
+    position: absolute;
+    bottom: -35px;
+    padding: 5px 5px;
+    left: -50%;
+    border: none;
+    color: rgb(226, 226, 226);
+    background-color: rgb(119, 119, 119);
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 500;
+    opacity: 0;
+    transition: opacity 0.25s;
+    pointer-events: none; 
+    white-space: nowrap;
+}
+.all-rightside-logo:hover .rightside-logo-hover{
+    opacity: 1;
+}

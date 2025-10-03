@@ -1,0 +1,52 @@
+.right-side-bar{
+    display: flex;
+    flex-direction: column;
+
+    position: fixed;
+    right: 0px;
+    top: 50px;
+    bottom: 0px;
+    background-color: rgb(243, 243, 243);
+    padding: 5px 8px;
+    width: 330px;
+}
+
+.contacts-right-side-bar img{
+    width: 22px;
+    padding: 3px 3px;
+    margin-left: 8px;
+}
+
+.contacts-right-side-bar, .contacts-logo{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: rgb(163, 164, 164);
+}
+
+.contacts-logo img:hover{
+    background-color: rgb(226, 226, 226);
+    border-radius: 15px;
+    cursor: pointer;
+}
+.rightbar-logo-hover{
+    position: absolute;
+    top: 50px;
+    right: 25px;
+    padding: 5px 5px;
+    border: none;
+    color: rgb(226, 226, 226);
+    background-color: rgb(119, 119, 119);
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 500;
+    opacity: 0;
+    transition: opacity 0.25s;
+    pointer-events: none; 
+    white-space: nowrap;
+}
+
+.rightbar:hover .rightbar-logo-hover{
+    opacity: 1;
+}
+

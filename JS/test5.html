@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+   <body>
+      <script>
+        const num1 = parseFloat(prompt("Input: "));
+
+        if (num1 % 3 == 0 && num1 % 9 == 0){
+            console.log(`Nhap vao so nguyen: ${num1}`)
+            console.log(`So ${num1} la so chia het cho 3 va 9`)
+        } else if (num1 % 3 ==0 && num1 % 9 !== 0){
+            console.log(`Nhap vao so nguyen: ${num1}`)
+            console.log(`So ${num1} chia het cho 3 nhung khong chia het cho 9`)
+        } else if (num1 % 3 !== 0) {
+            console.log(`Nhap vao so nguyen: ${num1}`)
+            console.log(`So ${num1} khong chia het cho 3`)
+        } else {
+            console.log(`Input khong phai la so nguyen`)
+        }
+        
+
+        
+
+      </script>
+   </body>
+</html>

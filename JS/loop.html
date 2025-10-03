@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Loop</title>
+  </head>
+  <body>
+    
+    
+
+
+    <script>
+
+        /*
+        for(let i=0; i<=5; i++){
+            console.log(i)
+        }
+
+
+        let randomNumber = 0
+        while (randomNumber <= 0.5){
+            randomNumber = Math.random()
+        }
+
+        console.log(randomNumber)
+        */
+        
+        const todoList = [
+            'Nau an',
+            'Rua chen',
+            'Xem Youtube',
+            'Choi Game'
+        ]
+
+        for(let i=0; i<=todoList.length-1; i++){
+            const value = todoList[i]
+            console.log(value)
+        }
+
+        const nums = [4, 5, 6]
+        let total = 0
+
+        for(let i=0; i<nums.length; i++){
+            const temp = nums[i]
+            total = total + temp
+        }
+        console.log(total)
+
+        //The Accumulator Pattern
+        let n = 6;
+        let total1 = 0;
+        for (let i = 1; i <= n; i++) {
+            total1 += i;
+        }
+        console.log(total1);
+ 
+    </script>
+  </body>
+</html>

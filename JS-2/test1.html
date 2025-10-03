@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise Array and loop</title>
+</head>
+<body>
+    <p>Array and Loop</p>
+    <script>
+        /* 
+        const soTuNhien = [12,23,36]
+        const a = nums[0]
+        const b = nums[2]
+        nums[0] = b
+        nums[2] = a
+        console.log(nums)
+        */
+
+        /*
+        const nums = [10,20,30,40,50]
+        const ten = ['a','b','c','d']
+        const abc = [123,345,345,23,12,21]
+
+        function doiGiaTriDau(tenArray){
+            const a = tenArray[0]
+            const b = tenArray[tenArray.length-1]
+            tenArray[0] = b
+            tenArray[tenArray.length-1] = a
+            console.log(tenArray)
+        }
+        function doiGiaTriThu2(tenArray){
+            const a = tenArray[1]
+            const b = tenArray[tenArray.length-2]
+            tenArray[1] = b
+            tenArray[tenArray.length-2] = a
+            console.log(tenArray)
+        }
+        */
+        
+        /*
+        function hello(name){
+            const array = [name, 10]
+            let a = 1 + name
+            console.log(a)
+            console.log(array)
+        }
+        hello(' igig')
+        hello(' google')
+        */
+       /* 
+        const nums  = [1,2,3]
+        const nums2 = [-2,0,99]
+        
+        nums[0] = nums[0] + 1
+        nums[1] = nums[1] + 1
+        nums[2] = nums[2] + 1
+        
+        function congMot(tenArray){
+            for(let i=0; i<=tenArray.length-1; i++){
+                console.log(i)
+                tenArray[i] = tenArray[i] + 1
+            }
+            console.log(tenArray)
+        }
+        function congHai(tenArray){
+            for(let i=0; i<=tenArray.length-1; i++){
+                console.log(i)
+                tenArray[i] = tenArray[i] + 2
+            }
+            console.log(tenArray)
+        }
+        const array1 = [2, 3, 1];
+        console.log(Math.min(...array1));
+        
+        
+        const n1 = [2,5,-6,10,8,5]
+        const n2 = [3,-1,4]
+        let max = 0
+        let min = 0
+        function minMax(array){
+            for(let i=0; i<=array.length-1; i++){
+                if (array[i]>=max){
+                    max = array[i]
+                } else if(array[i]<=min){
+                    min = array[i]
+                }
+            }
+            console.log(max)
+            console.log(min)
+        }
+        minMax(n1)
+        */
+
+        const n1 = [3,1,2,4,10,8,-2]
+        const n2 = [-2,-5,10]
+        let max = 0
+        let min = 0
+        function minMax(a){
+            
+            for(let i=0; i<=a.length-1; i++){
+                if(a[i]>=max){
+                    max = a[i]
+                } else if(a[i]<=min){
+                    min = a[i]
+                }
+            }
+            console.log(`so lon nhat: ${max}`)
+            console.log(`so nho nhat: ${min}`)
+            
+        }
+
+        
+
+
+        minMax(n2)
+
+
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    </script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+  <head></head>
+  <body>
+    <div style="background-color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    width: 150px;
+    position: absolute;
+    top: 50px;
+    left: 30%;
+    ">
+    <input type="text">
+        <p>
+            <button onclick="clickButtonCalculator('1')">1</button>
+            <button onclick="clickButtonCalculator('2')">2</button>
+            <button onclick="clickButtonCalculator('3')">3</button>
+            <button onclick="clickButtonCalculator(' + ')">+</button>
+            <button onclick="clickButtonCalculator(' - ')">-</button>  
+        </p>
+        <p>
+            <button onclick="clickButtonCalculator('4')">4</button>
+            <button onclick="clickButtonCalculator('5')">5</button>
+            <button onclick="clickButtonCalculator('6')">6</button>
+            <button onclick="clickButtonCalculator(' * ')">*</button>  
+            <button onclick="clickButtonCalculator(' / ')">/</button>
+        </p>
+        <p>
+            <button onclick="clickButtonCalculator('7')">7</button>
+            <button onclick="clickButtonCalculator('8')">8</button>
+            <button onclick="clickButtonCalculator('9')">9</button>
+            <button onclick="
+                calculation = eval(calculation)
+                console.log(`= ${calculation}`)
+            ">=</button>
+            
+            <button onclick="calculation=''">C</button>
+
+        </p>
+    </div>
+    <script>
+        let calculation =''
+        function clickButtonCalculator(numberOrOperator){
+            calculation += numberOrOperator
+            console.log(calculation)
+        }
+    </script>
+
+  </body>
+</html>

@@ -1,0 +1,33 @@
+#header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    z-index: 100;
+    padding-left: 15px;
+    background-color: white;
+    box-shadow: 3px 3px 5px rgba(192, 187, 187, 0.5);
+}
+#header-right-section{
+    display: flex;
+    flex-direction: row;
+
+}
+
+#header-logo{
+    width: 80px
+}
+
+#header-right-section-element{
+    margin-right: 10px;
+}
+
+#header-right-section-element,#header-logo:hover{
+    cursor: pointer;
+}
+
+
+

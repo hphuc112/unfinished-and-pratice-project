@@ -1,0 +1,55 @@
+.left-side-bar{
+    display: flex;
+    flex-direction: column;
+    
+    position: fixed;
+    top: 50px;
+    left: 0px;
+    bottom: 0px;
+    width: 330px;;
+    background-color: rgb(249, 249, 249);
+    justify-content: space-around;
+    padding: 15px 10px 0px 10px;
+    min-height: 650px;
+
+    overflow-y: scroll;
+}
+
+.left-side-bar-avatar{
+    width: 30px;
+    margin-right: 10px;
+}
+
+.left-side-content{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    width: 290px;
+    padding-left: 10px;
+}
+.left-side-content:hover{
+    background-color: rgb(230, 232, 232);
+    border-radius: 7px;
+    cursor: pointer;
+}
+.left-side-bar p{
+    font-weight: 700;
+    color: rgb(84, 84, 84);
+    font-size: 13px;
+}
+.seemore-button{
+    width: 30px;
+    height: 30px;
+    border-radius: 15px;
+    border: none;
+    margin-right: 28px;
+    background-color: rgb(223, 220, 218);
+    text-align: center;
+}
+
+.left-side-bar-logo{
+    width: 36px;
+    height: 36px;
+    margin-right: 10px;
+    margin-left: -3px;
+}

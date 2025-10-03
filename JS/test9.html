@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+   <body>
+        <button onclick="soSanhLuaChonCuaMayVoiNguoiChoi('chẵn')">Chọn chẵn</button>
+        <button onclick="soSanhLuaChonCuaMayVoiNguoiChoi('lẻ')">Chọn lẻ</button>
+      <script>      
+        function deMayQuayRaChanHayLe(){
+            let computerMove='';
+            const randomNumber= Math.random()*10;
+            if (randomNumber>=0 && randomNumber<=5){
+                computerMove = 'chẵn';
+            }else if ( randomNumber>5 && randomNumber<=10){
+                computerMove ='lẻ';
+            }
+            return computerMove
+        }
+        function soSanhLuaChonCuaMayVoiNguoiChoi(a){        
+            let result = ''
+            const computerMove = deMayQuayRaChanHayLe()
+            if(a === 'chẵn'){
+                if(computerMove === 'chẵn'){
+                    result = 'Win'
+                } else{
+                    result = 'Lose'
+                }
+            } else if (a === 'lẻ'){
+                if(computerMove === 'chẵn'){
+                    result = 'Lose'
+                } else{
+                    result = 'Win'
+                }
+            }
+            alert(`Bạn chọn ${a}. Máy quay ra ${computerMove}. Bạn ${result}!`)
+        }
+
+
+      </script>
+   </body>
+</html>

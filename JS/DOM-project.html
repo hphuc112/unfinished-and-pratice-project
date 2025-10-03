@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>DOM project</title>
+  </head>
+  <body>
+    <p>Youtube subcribe button</p>
+    <button onclick="subcribeButton()" class="nut">Subcribe</button>
+
+    <div style = "background-color: rgb(129, 184, 184);">
+        <p>Amazon Shipping Calculator</p>
+        <p>Orders under $40 = +$10 shipping.</p>
+        <p>Orders over $40 = FREE shipping.</p>
+        <input type="text" placeholder="Cost of order" class="js-cost">
+        <button onclick="
+            tinhTongTien()
+        ">Calculate</button>
+        <p class="thanhTien"></p>
+    </div>
+    
+    <script>
+      function subcribeButton(){
+        let abc = document.querySelector('.nut').innerHTML
+        if(abc === 'Subcribe'){
+            document.querySelector('.nut').
+                innerHTML = 'Subcribed'
+        } else if(abc === 'Subcribed')
+            document.querySelector('button').
+                innerHTML = 'Subcribe'
+      }
+
+      function tinhTongTien(){
+        const input = document.querySelector('.js-cost')
+        const cost = input.value
+        if(cost<40){
+            document.querySelector('.thanhTien').innerHTML = `${cost}+10`
+            let abc = document.querySelector('.thanhTien').innerHTML
+            abc = eval(abc)
+            document.querySelector('.thanhTien').innerHTML = `$ ${abc}`
+        } else {
+            document.querySelector('.thanhTien').innerHTML = `${cost}`
+            let abc = document.querySelector('.thanhTien').innerHTML
+            abc = eval(abc)
+            document.querySelector('.thanhTien').innerHTML = `$ ${abc}`
+        }
+      }
+
+
+    </script>
+  </body>
+</html>

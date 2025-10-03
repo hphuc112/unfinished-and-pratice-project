@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+   <body>
+      <script>
+        const soCon = parseFloat(prompt("Nhập vào số con: "));
+        const soChan = parseFloat(prompt("Nhập vào số chân: "));
+        let soCho = (soChan - 2*soCon) /2
+        let soGa = soCon - (soChan - 2*soCon)/2;
+
+        if ((soChan - 2*soCon) %2 != 0) {
+            console.log(`Không hợp lệ`);
+            
+        } else {
+            console.log(`Số chó là: ${soCho}`);
+            console.log(`Số gà là: ${soGa}`);
+        }
+
+      </script>
+   </body>
+</html>
